@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Saiyan Scouter Live Warrior ID">
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05130E"/>
+      <stop offset="55%" stop-color="#091B18"/>
+      <stop offset="100%" stop-color="#0E1726"/>
+    </linearGradient>
+    <linearGradient id="sp-pl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="65%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="sp-db" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="40%" stop-color="#FFB703"/>
+      <stop offset="100%" stop-color="#C94A00"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="596" height="296" rx="16" fill="url(#sp-bg)" stroke="#10B981" stroke-width="2"/>
+  <g stroke="#10B981" stroke-width="0.5" opacity="0.12">
+    <line x1="20" y1="74" x2="580" y2="74"/>
+    <line x1="20" y1="126" x2="580" y2="126"/>
+    <line x1="20" y1="178" x2="580" y2="178"/>
+    <line x1="20" y1="230" x2="580" y2="230"/>
+  </g>
+  <text x="26" y="44" font-family="'DejaVu Sans Mono', monospace" font-size="14" font-weight="800" letter-spacing="2" fill="#34D399">SAIYAN SCOUTER // WARRIOR ID</text>
+  <g transform="translate(556, 36)"><circle cx="0.0" cy="0.0" r="14.0" fill="url(#sp-db)" stroke="#FFB703" stroke-width="0.98"/>
+<ellipse cx="-3.9" cy="-4.2" rx="4.8" ry="2.8" fill="#FFF7D6" opacity="0.72" transform="rotate(-28 -3.9 -4.2)"/>
+<polygon points="-4.48,-7.00 -3.76,-5.20 -1.82,-5.07 -3.31,-3.82 -2.83,-1.93 -4.48,-2.97 -6.13,-1.93 -5.65,-3.82 -7.14,-5.07 -5.20,-5.20" fill="#C1121F"/>
+<polygon points="4.48,-7.00 5.20,-5.20 7.14,-5.07 5.65,-3.82 6.13,-1.93 4.48,-2.97 2.83,-1.93 3.31,-3.82 1.82,-5.07 3.76,-5.20" fill="#C1121F"/>
+<polygon points="-4.48,1.40 -3.76,3.20 -1.82,3.33 -3.31,4.58 -2.83,6.47 -4.48,5.43 -6.13,6.47 -5.65,4.58 -7.14,3.33 -5.20,3.20" fill="#C1121F"/>
+<polygon points="4.48,1.40 5.20,3.20 7.14,3.33 5.65,4.58 6.13,6.47 4.48,5.43 2.83,6.47 3.31,4.58 1.82,3.33 3.76,3.20" fill="#C1121F"/></g>
+  <line x1="26" y1="58" x2="574" y2="58" stroke="#10B981" stroke-width="1.2" opacity="0.45"/>
+
+  <g font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="14.5">
+    <text x="26" y="90" font-weight="800" fill="#F59E0B">WARRIOR</text>
+    <text x="148" y="90" font-weight="800" fill="#F8FAFC">garid-dev</text>
+
+    <text x="26" y="121" font-weight="800" fill="#F59E0B">CLASS</text>
+    <text x="148" y="121" fill="#E2E8F0">Full-Stack &amp; Backend Developer</text>
+
+    <text x="26" y="152" font-weight="800" fill="#F59E0B">LANGUAGES</text>
+    <text x="148" y="152" fill="#E2E8F0">JS · Python · Java · HTML/CSS · PowerShell</text>
+
+    <text x="26" y="183" font-weight="800" fill="#F59E0B">RANK</text>
+    <text x="148" y="183" font-weight="800" fill="#FACC15">SUPER SAIYAN (147 contribs)</text>
+
+    <text x="26" y="214" font-weight="800" fill="#F59E0B">MISSIONS</text>
+    <text x="148" y="214" fill="#E2E8F0">19 Public Repos · Gegee Academy</text>
+
+    <text x="26" y="245" font-weight="800" fill="#F59E0B">POWER</text>
+    <text x="148" y="245" font-family="'DejaVu Sans Mono', monospace" font-weight="800" fill="#FACC15">14,700 (OVER 9,000)</text>
+  </g>
+
+  <text x="26" y="276" font-family="'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#6EE7B7">KI OUTPUT</text>
+  <rect x="108" y="266" width="260" height="11" rx="5.5" fill="#0F2922" stroke="#10B981" stroke-width="0.9"/>
+  <rect x="108" y="266" width="152" height="11" rx="5.5" fill="url(#sp-pl)"/>
+  <text x="574" y="276" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" fill="#38BDF8">LIVE SYNCED</text>
+</svg>
