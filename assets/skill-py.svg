@@ -16,7 +16,7 @@
     <style>
       .ki-fill { animation: kiCharge 2.4s ease-out forwards; }
       .ki-glow { animation: kiPulse 2.6s ease-in-out infinite; }
-      @keyframes kiCharge { from { width: 0px; } to { width: 278px; } }
+      @keyframes kiCharge { from { width: 0px; } to { width: 224px; } }
       @keyframes kiPulse { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
     </style>
   </defs>
@@ -27,8 +27,8 @@
 <polygon points="6.80,-4.00 7.83,-1.42 10.60,-1.24 8.47,0.54 9.15,3.24 6.80,1.76 4.45,3.24 5.13,0.54 3.00,-1.24 5.77,-1.42" fill="#C1121F"/></g>
   <text x="72" y="34" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Python</text>
   <text x="72" y="52" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="11.5" fill="#94A3B8">Backend Servers &amp; Automation</text>
-  <text x="412" y="36" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="800" fill="#38BDF8">82%</text>
+  <text x="412" y="36" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="800" fill="#38BDF8">66%</text>
   <text x="412" y="52" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="10" fill="#64748B">KI LEVEL</text>
   <rect x="72" y="64" width="340" height="12" rx="6" fill="#1E293B"/>
-  <rect x="72" y="64" width="278" height="12" rx="6" fill="url(#bar-py)" class="ki-fill ki-glow"/>
+  <rect x="72" y="64" width="224" height="12" rx="6" fill="url(#bar-py)" class="ki-fill ki-glow"/>
 </svg>

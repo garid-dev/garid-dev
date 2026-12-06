@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 435 130" width="435" height="130" role="img" aria-label="setgelsudlal — SSJ2 Gohan Mission Card">
+  <defs>
+    <linearGradient id="mc-bg-3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#161E31"/>
+    </linearGradient>
+    <radialGradient id="mc-orb-3" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="38%" stop-color="#FFB703"/>
+      <stop offset="100%" stop-color="#C94A00"/>
+    </radialGradient>
+    <clipPath id="mc-av-3"><rect x="14" y="14" width="102" height="102" rx="14"/></clipPath>
+  </defs>
+  <rect x="2" y="2" width="431" height="126" rx="16" fill="url(#mc-bg-3)" stroke="#FB7185" stroke-width="1.6"/>
+
+  <!-- Z-Fighter Anime Portrait -->
+  <g clip-path="url(#mc-av-3)">
+    <image href="" x="14" y="14" width="102" height="102" preserveAspectRatio="xMidYMid slice"/>
+  </g>
+  <rect x="14" y="14" width="102" height="102" rx="14" fill="none" stroke="#FB7185" stroke-width="1.6"/>
+  <!-- Mini Dragon Ball Star Badge -->
+  <g transform="translate(106, 106)"><circle cx="0.0" cy="0.0" r="12.0" fill="url(#mc-orb-3)" stroke="#FFB703" stroke-width="0.84"/>
+<ellipse cx="-3.4" cy="-3.6" rx="4.1" ry="2.4" fill="#FFF7D6" opacity="0.72" transform="rotate(-28 -3.4 -3.6)"/>
+<polygon points="0.00,-6.72 0.62,-5.17 2.28,-5.06 1.00,-3.99 1.41,-2.38 0.00,-3.26 -1.41,-2.38 -1.00,-3.99 -2.28,-5.06 -0.62,-5.17" fill="#C1121F"/>
+<polygon points="-4.08,0.72 -3.46,2.27 -1.80,2.38 -3.08,3.45 -2.67,5.06 -4.08,4.18 -5.49,5.06 -5.08,3.45 -6.36,2.38 -4.70,2.27" fill="#C1121F"/>
+<polygon points="4.08,0.72 4.70,2.27 6.36,2.38 5.08,3.45 5.49,5.06 4.08,4.18 2.67,5.06 3.08,3.45 1.80,2.38 3.46,2.27" fill="#C1121F"/></g>
+
+  <!-- Mission Details -->
+  <text x="132" y="34" font-family="'DejaVu Sans Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.3" fill="#FB7185">Z-FIGHTER: SSJ2 GOHAN</text>
+  <text x="132" y="58" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">setgelsudlal</text>
+  <text x="132" y="79" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="12" fill="#CBD5E1">Interactive psychology web app</text>
+
+  <rect x="132" y="92" width="122" height="24" rx="12" fill="#0F172A" stroke="#FB7185" stroke-width="1"/>
+  <text x="193" y="108" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" fill="#FB7185">HTML · CSS</text>
+  <text x="415" y="108" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="700" fill="#FACC15">OPEN REPO →</text>
+</svg>

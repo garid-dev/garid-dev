@@ -16,7 +16,7 @@
     <style>
       .ki-fill { animation: kiCharge 2.4s ease-out forwards; }
       .ki-glow { animation: kiPulse 2.6s ease-in-out infinite; }
-      @keyframes kiCharge { from { width: 0px; } to { width: 251px; } }
+      @keyframes kiCharge { from { width: 0px; } to { width: 204px; } }
       @keyframes kiPulse { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
     </style>
   </defs>
@@ -28,8 +28,8 @@
 <polygon points="6.80,1.20 7.83,3.78 10.60,3.96 8.47,5.74 9.15,8.44 6.80,6.96 4.45,8.44 5.13,5.74 3.00,3.96 5.77,3.78" fill="#C1121F"/></g>
   <text x="72" y="34" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Java</text>
   <text x="72" y="52" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="11.5" fill="#94A3B8">Object-Oriented &amp; App Dev</text>
-  <text x="412" y="36" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="800" fill="#FB923C">74%</text>
+  <text x="412" y="36" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="800" fill="#FB923C">60%</text>
   <text x="412" y="52" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="10" fill="#64748B">KI LEVEL</text>
   <rect x="72" y="64" width="340" height="12" rx="6" fill="#1E293B"/>
-  <rect x="72" y="64" width="251" height="12" rx="6" fill="url(#bar-java)" class="ki-fill ki-glow"/>
+  <rect x="72" y="64" width="204" height="12" rx="6" fill="url(#bar-java)" class="ki-fill ki-glow"/>
 </svg>
