@@ -43,17 +43,17 @@
     <text x="148" y="152" fill="#E2E8F0">JS · Python · Java · HTML/CSS · PowerShell</text>
 
     <text x="26" y="183" font-weight="800" fill="#F59E0B">RANK</text>
-    <text x="148" y="183" font-weight="800" fill="#FACC15">SUPER SAIYAN (156 contribs)</text>
+    <text x="148" y="183" font-weight="800" fill="#FACC15">SUPER SAIYAN (159 contribs)</text>
 
     <text x="26" y="214" font-weight="800" fill="#F59E0B">MISSIONS</text>
-    <text x="148" y="214" fill="#E2E8F0">19 Public Repos · Gegee Academy</text>
+    <text x="148" y="214" fill="#E2E8F0">20 Public Repos · Gegee Academy</text>
 
     <text x="26" y="245" font-weight="800" fill="#F59E0B">POWER</text>
-    <text x="148" y="245" font-family="'DejaVu Sans Mono', monospace" font-weight="800" fill="#FACC15">15,600 (OVER 9,000)</text>
+    <text x="148" y="245" font-family="'DejaVu Sans Mono', monospace" font-weight="800" fill="#FACC15">15,900 (OVER 9,000)</text>
   </g>
 
   <text x="26" y="276" font-family="'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#6EE7B7">KI OUTPUT</text>
   <rect x="108" y="266" width="260" height="11" rx="5.5" fill="#0F2922" stroke="#10B981" stroke-width="0.9"/>
-  <rect x="108" y="266" width="162" height="11" rx="5.5" fill="url(#sp-pl)"/>
+  <rect x="108" y="266" width="165" height="11" rx="5.5" fill="url(#sp-pl)"/>
   <text x="574" y="276" text-anchor="end" font-family="'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" fill="#38BDF8">LIVE SYNCED</text>
 </svg>
